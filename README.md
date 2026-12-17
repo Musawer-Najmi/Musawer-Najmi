@@ -1,22 +1,49 @@
 # Musawer Najmi
 
-**AI Forward Deployed Engineer**: I turn everyday commercial work into AI-powered automations with n8n.
+### AI Forward Deployed Engineer
 
-## What I do
+I turn everyday commercial work (sales chats, orders, production, delivery and payments) into AI-powered automations that a business runs every day.
 
-I sit close to the business, find the repetitive work that slows it down, and ship automations that run it.
+## What the role means
 
-- **Discover:** map how the work is actually done, step by step
-- **Design:** decide what AI handles, what rules handle, and where a person approves
-- **Deploy:** build it in n8n and connect it to the tools the team already uses
-- **Improve:** watch real runs, fix failures, and refine
+A Forward Deployed Engineer works inside the business, not apart from it. I learn how the work is really done, build the automation, put it into daily use, and keep fixing it against what happens in real life.
+
+| Step | What I do |
+| --- | --- |
+| **Discover** | Follow a task from start to finish: what comes in, who handles it, what goes out, where time is lost |
+| **Design** | Decide what AI handles, what fixed rules handle, and where a person approves |
+| **Deploy** | Build it in n8n and connect it to the tools the team already uses |
+| **Improve** | Read real runs, find the cause of each mistake, fix it and record it |
 
 ## From commercial activity to AI automation
 
-I start from the commercial task itself, not the tool: what comes in, who handles it, what goes out, and where time is lost. Then I rebuild that path as a workflow, with AI on the language-heavy steps and a person approving the decisions that matter.
+Built for a made-to-order fashion retailer, using n8n.
 
-Project write-ups are coming soon.
+| Commercial activity | What the automation does |
+| --- | --- |
+| **Customer enquiries** | A WhatsApp assistant answers about price, model, size, returns and order status in Turkish, English, Arabic and Russian, including from a photo, and passes uncertain cases to the team |
+| **Order taking** | Creates the online store order from the chat, sends the confirmation and reads payment receipts |
+| **Order follow-up** | Asks for measurements after a website order, with e-mail follow-up in the customer's language for international orders |
+| **Abandoned carts** | Sends one polite WhatsApp reminder, with limits so customers are not messaged repeatedly |
+| **Production planning** | Proposes manufacturing orders from open sales and creates them in the ERP after one tap of approval |
+| **Delivery problems** | Spots failed deliveries and tells the customer which courier branch to contact |
+| **Cash on delivery** | Compares what the courier collected with the order amount and flags any mismatch |
+| **Management** | Gives the owner one place in Telegram for alerts, approvals and questions about the business |
+
+## Also built
+
+**Courier return alerts** (Node.js): checks shipments every hour, tells the right staff member when a parcel is coming back or is picked up at a branch, and sends a weekly report.
+
+## How I keep AI safe in a business
+
+- **People approve money and production.** Payments are never marked as received automatically.
+- **Rules check AI replies** before they reach a customer.
+- **Uncertain means ask.** The assistant hands the case to a person.
+- **Secrets and customer data stay out of code repositories.**
 
 ## Toolbox
 
-n8n · AI / LLM integrations · APIs and webhooks
+**Automation:** n8n (workflows, webhooks, data tables) <br>
+**AI:** Claude API, AI-assisted development with Claude Code and Codex <br>
+**Commerce and operations:** Shopify, Odoo, WhatsApp Business API, Telegram, Gmail, courier APIs <br>
+**Code:** JavaScript, Node.js
