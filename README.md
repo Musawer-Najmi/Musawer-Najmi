@@ -21,14 +21,14 @@ Built for a made-to-order fashion retailer, using n8n.
 
 | Commercial activity | What the automation does |
 | --- | --- |
-| **Customer enquiries** | A WhatsApp assistant answers about price, model, size, returns and order status in Turkish, English, Arabic and Russian, including from a photo, and passes uncertain cases to the team |
-| **Order taking** | Creates the online store order from the chat, sends the confirmation and reads payment receipts |
-| **Order follow-up** | Asks for measurements after a website order, with e-mail follow-up in the customer's language for international orders |
-| **Abandoned carts** | Sends one polite WhatsApp reminder, with limits so customers are not messaged repeatedly |
-| **Production planning** | Proposes manufacturing orders from open sales and creates them in the ERP after one tap of approval |
-| **Delivery problems** | Spots failed deliveries and tells the customer which courier branch to contact |
-| **Cash on delivery** | Compares what the courier collected with the order amount and flags any mismatch |
-| **Management** | Gives the owner one place in Telegram for alerts, approvals and questions about the business |
+| [**Customer enquiries**](https://github.com/Musawer-Najmi/whatsapp-sales-assistant) | A WhatsApp assistant answers about price, model, size, returns and order status in Turkish, English, Arabic and Russian, including from a photo, and passes uncertain cases to the team |
+| [**Order taking**](https://github.com/Musawer-Najmi/whatsapp-sales-assistant) | Creates the online store order from the chat, sends the confirmation and reads payment receipts |
+| [**Order follow-up**](https://github.com/Musawer-Najmi/order-follow-up) | Asks for measurements after a website order, with e-mail follow-up in the customer's language for international orders |
+| [**Abandoned carts**](https://github.com/Musawer-Najmi/abandoned-cart-recovery) | Sends one polite WhatsApp reminder, with limits so customers are not messaged repeatedly |
+| [**Production planning**](https://github.com/Musawer-Najmi/production-planning) | Proposes manufacturing orders from open sales and creates them in the ERP after one tap of approval |
+| [**Delivery problems**](https://github.com/Musawer-Najmi/delivery-failure-alerts) | Spots failed deliveries and tells the customer which courier branch to contact |
+| [**Cash on delivery**](https://github.com/Musawer-Najmi/cash-on-delivery-reconciliation) | Compares what the courier collected with the order amount and flags any mismatch |
+| [**Management**](https://github.com/Musawer-Najmi/business-owner-ai-assistant) | Gives the owner one place in Telegram for alerts, approvals and questions about the business |
 
 ## Also built
 
