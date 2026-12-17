@@ -4,6 +4,8 @@
 
 I turn everyday commercial work (sales chats, orders, production, delivery and payments) into AI-powered automations that a business runs every day.
 
+**Want automations like these for your business?** Email me: [musawernajmi6@gmail.com](mailto:musawernajmi6@gmail.com)
+
 ## What the role means
 
 A Forward Deployed Engineer works inside the business, not apart from it. I learn how the work is really done, build the automation, put it into daily use, and keep fixing it against what happens in real life.
