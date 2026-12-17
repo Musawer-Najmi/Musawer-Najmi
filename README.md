@@ -2,9 +2,9 @@
 
 ### AI Forward Deployed Engineer
 
-I turn everyday commercial work (sales chats, orders, production, delivery and payments) into AI-powered automations that a business runs every day.
+I design and deploy AI agents and automated workflows that turn everyday commercial work (sales chats, orders, production, delivery and payments) into systems a business runs every day.
 
-**Want automations like these for your business?** Email me: [musawernajmi6@gmail.com](mailto:musawernajmi6@gmail.com)
+**Want AI agents or automation for your business?** Email me: [musawernajmi6@gmail.com](mailto:musawernajmi6@gmail.com)
 
 ## What the role means
 
@@ -14,12 +14,29 @@ A Forward Deployed Engineer works inside the business, not apart from it. I lear
 | --- | --- |
 | **Discover** | Follow a task from start to finish: what comes in, who handles it, what goes out, where time is lost |
 | **Design** | Decide what AI handles, what fixed rules handle, and where a person approves |
-| **Deploy** | Build it in n8n and connect it to the tools the team already uses |
+| **Deploy** | Build it with the right approach (AI agent, workflow platform or custom code) and connect it to the tools the team already uses |
 | **Improve** | Read real runs, find the cause of each mistake, fix it and record it |
+
+## What I build
+
+**Agentic systems**
+
+- Customer-facing agents that answer questions, take orders and hand over to people
+- Internal assistants that use business tools on request
+- Multi-agent setups where specialised agents review and check work
+- AI that reads messages, photos, receipts and e-mails, then acts on them
+
+**Automated workflows**
+
+- Sales, customer service and marketing follow-up
+- Orders, delivery and returns
+- Payments and reconciliation
+- Production planning and operations
+- Reporting, alerts and approvals
 
 ## From commercial activity to AI automation
 
-Built for a made-to-order fashion retailer, using n8n.
+Examples built for a made-to-order fashion retailer.
 
 | Commercial activity | What the automation does |
 | --- | --- |
@@ -45,7 +62,7 @@ Built for a made-to-order fashion retailer, using n8n.
 
 ## Toolbox
 
-**Automation:** n8n (workflows, webhooks, data tables) <br>
-**AI:** Claude API, AI-assisted development with Claude Code and Codex <br>
+**Automation:** n8n, custom services, APIs, webhooks, scheduled and event-driven jobs <br>
+**AI:** Claude API, tool-using AI agents, MCP, AI-assisted development with Claude Code and Codex <br>
 **Commerce and operations:** Shopify, Odoo, WhatsApp Business API, Telegram, Gmail, courier APIs <br>
 **Code:** JavaScript, Node.js
